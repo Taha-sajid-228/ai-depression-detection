@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+/* Global settings */
+.stApp, .stMarkdown, p, label {
+    font-family: 'Inter', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+/* Custom Metric Cards */
+.metric-card {
+    background: linear-gradient(145deg, #1e293b, #0f172a);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    border-top: 4px solid #8b5cf6;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+    border-left: 1px solid rgba(139, 92, 246, 0.2);
+    border-right: 1px solid rgba(139, 92, 246, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 50%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+.metric-card:hover::before {
+    left: 100%;
+}
+
+.metric-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(139, 92, 246, 0.3), 0 10px 10px -5px rgba(139, 92, 246, 0.2);
+    border-top: 4px solid #a78bfa;
+}
+
+.metric-card h3 {
+    margin: 0;
+    color: #94a3b8 !important;
+    font-size: 1.1rem;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px;
+}
+
+.metric-card h2 {
+    margin: 12px 0 0 0;
+    color: #f8fafc !important;
+    font-size: 2.8rem;
+    font-weight: 700 !important;
+    background: -webkit-linear-gradient(#f8fafc, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Button styling */
+.stButton>button {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%) !important;
+    color: white !important;
+    border-radius: 12px !important;
+    border: none !important;
+    padding: 0.75rem 1.5rem !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+    transition: all 0.3s ease !important;
+    width: 100%;
+    box-shadow: 0 4px 6px -1px rgba(139, 92, 246, 0.3) !important;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 15px -3px rgba(139, 92, 246, 0.5) !important;
+    background: linear-gradient(135deg, #a78bfa 0%, #818cf8 100%) !important;
+}
+
+.stButton>button:active {
+    transform: translateY(1px) !important;
+}
+
+/* Input Fields */
+.stTextInput>div>div>input,
+.stNumberInput>div>div>input {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border: 1px solid #334155 !important;
+    border-radius: 8px !important;
+    padding: 0.5rem 1rem !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.stTextInput>div>div>input:focus,
+.stNumberInput>div>div>input:focus {
+    border-color: #8b5cf6 !important;
+    box-shadow: 0 0 0 1px #8b5cf6 !important;
+}
+
+/* Selectboxes and Sliders */
+.stSelectbox>div>div {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    border-radius: 8px !important;
+    color: #f8fafc !important;
+}
+
+/* Headers Gradient */
+.gradient-text {
+    background: linear-gradient(90deg, #a855f7, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+/* Info/Warning/Success boxes */
+.stAlert {
+    border-radius: 12px !important;
+    border: none !important;
+}
+
+/* Form Container */
+[data-testid="stForm"] {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar Branding */
+[data-testid="stSidebarNav"]::before {
+    content: "🧠 MindCare AI";
+    display: block;
+    padding: 20px 20px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #f8fafc;
+    background: linear-gradient(90deg, #a855f7, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Fix input contrast */
+label {
+    color: #cbd5e1 !important;
+    font-weight: 500 !important;
+}
